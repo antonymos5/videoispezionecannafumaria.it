@@ -35,6 +35,7 @@
     footer a{color:#646b7a}
     footer a:hover{color:var(--ambra)}
   </style>
+  <script src="/posthog.js" defer></script>
 </head>
 <body>
 <header>
@@ -46,7 +47,7 @@
 
 <div class="container">
   <h1>Cookie Policy</h1>
-  <p class="data-agg">Ultimo aggiornamento: marzo 2025 · Conforme al D.Lgs. 196/2003 (Codice Privacy) e alle Linee Guida Cookie del Garante del 10 giugno 2021</p>
+  <p class="data-agg">Ultimo aggiornamento: 23 novembre 2026 · Conforme al D.Lgs. 196/2003 (Codice Privacy) e alle Linee Guida Cookie del Garante del 10 giugno 2021</p>
 
   <h2>1. Cosa sono i cookie</h2>
   <p>I cookie sono piccoli file di testo che i siti web salvano sul dispositivo dell'utente durante la navigazione. Permettono al sito di memorizzare informazioni (es. preferenze, sessione) e di riconoscere il dispositivo alle visite successive.</p>
@@ -62,21 +63,21 @@
       <td><span class="badge badge-green">Non richiesto</span></td>
     </tr>
     <tr>
-      <td><code>_ga</code></td>
-      <td>Analitico (Google Analytics)</td>
-      <td>2 anni</td>
-      <td>Distingue gli utenti per statistiche aggregate anonime</td>
-      <td><span class="badge badge-yellow">Richiesto</span></td>
+      <td><code>cc</code></td>
+      <td>Tecnico (localStorage)</td>
+      <td>Persistente (browser)</td>
+      <td>Memorizza la scelta dell'utente sul banner cookie (pagine dei comuni)</td>
+      <td><span class="badge badge-green">Non richiesto</span></td>
     </tr>
     <tr>
-      <td><code>_ga_*</code></td>
-      <td>Analitico (Google Analytics)</td>
-      <td>2 anni</td>
-      <td>Mantiene lo stato della sessione per Google Analytics</td>
+      <td><code>ph_phc_&hellip;_posthog</code></td>
+      <td>Statistico (PostHog, prima parte: cookie e localStorage)</td>
+      <td>12 mesi</td>
+      <td>Identificativo anonimo del visitatore e della sessione per le statistiche e la registrazione della navigazione</td>
       <td><span class="badge badge-yellow">Richiesto</span></td>
     </tr>
   </table>
-  <p><strong>Nota:</strong> I cookie analitici di Google Analytics sono attivati solo previo consenso esplicito dell'utente tramite il banner. In assenza di consenso, nessun dato di navigazione viene trasmesso a Google.</p>
+  <p><strong>Statistiche delle visite &ndash; PostHog.</strong> Il sito non usa Google Analytics. Per capire come viene usato (pagine visitate, provenienza, clic sul telefono e su WhatsApp) utilizza <strong>PostHog</strong>, fornito da PostHog Inc. come responsabile del trattamento (art. 28 GDPR), con server nell'Unione Europea (Francoforte) e senza indirizzo IP. <strong>Senza consenso</strong> conta le pagine in forma anonima, senza installare cookie n&eacute; scrivere nulla sul dispositivo. <strong>Con il consenso</strong> (&laquo;Accetta tutti&raquo;) salva l'identificativo anonimo indicato in tabella e registra in forma anonima la navigazione (i campi dei moduli sono sempre oscurati). Informativa: <a href="https://posthog.com/privacy" target="_blank" rel="noopener noreferrer">posthog.com/privacy</a>.</p>
 
   <h2>3. Cookie di terze parti</h2>
   <p>Questo sito può caricare font da <strong>Google Fonts</strong> (fonts.googleapis.com). Tale richiesta può trasmettere l'indirizzo IP dell'utente a Google LLC. Google dichiara di non associare questi dati ad altri dati dell'utente. Per maggiori informazioni: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a>.</p>
