@@ -42,16 +42,6 @@
   </url>
 
   <!-- PAGINE LEGALI -->
-  <url>
-    <loc>https://videoispezionecannafumaria.it/privacy.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://videoispezionecannafumaria.it/cookie.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
 
   <!-- PAGINE CITTÀ -->
   <url><loc>https://videoispezionecannafumaria.it/san-donato-milanese/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
